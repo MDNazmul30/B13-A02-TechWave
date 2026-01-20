@@ -214,5 +214,150 @@ header h2{
     
 
 }
+.card-section {
+    padding: 80px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Cards row */
+.card-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap; /* IMPORTANT */
+    
+    height: 440px;
+}
+
+/* Individual card */
+.card {
+    width: 100%;
+    max-width: 360px;
+    border-radius: 24px;
+    background:rgba(53, 17, 101, 0.4);
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.vedio {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    height: 50%;
+    border-radius: 24px 24px 0px 0px;
+   
+}
+
+.vedio iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+.card-tex{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+}
+/* Host part */
+.host {
+    display: flex;
+    padding: 40px;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    background:rgba(53, 17, 101, 0.4);
+    width: 67%;
+    border-radius: 40px;
+    
+    
+}
+
+.host img {
+    max-width: 220px;
+}
+.host-text{
+        display: flex;
+        flex-direction: column;
+    gap: 4px;
+    justify-content: center;
+    align-items: flex-start;
+
+}
+.host-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    
+}
+.host-img{
+    height: 30px;
+    width: 30px;
+    width:100% ;
+    border-radius: 50%;
+    background-color: #00FF88;
+}
 
 
+/* Main footer container */
+.footer {
+    background-image: url(../assets/footer-bg.png);
+    background-size: cover;
+    background-position: center;
+    min-height: 412px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    text-align: center;
+    padding-top: 7%;
+    
+}
+
+.footer h1 {
+    font-size: 36px;
+    font-weight: 700px;
+}
+
+.footer-items {
+    list-style: none;
+    display: flex;
+    gap: 40px; 
+    padding: 0;
+    margin: 10px 0 20px;
+}
+
+.footer-items li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.footer-items li img {
+    width: 22px;
+}
+
+
+.footer p {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-items {
+        flex-direction: column;
+
+        gap: 16px;
+    }
+}
